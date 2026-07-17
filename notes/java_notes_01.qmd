@@ -2,7 +2,7 @@
 title: "Java Programming I"
 author: "Andrew Winter"
 toc: true
-toc-depth: 4
+toc-depth: 2
 toc-title: Contents
 format:
   html:
@@ -11,11 +11,9 @@ jupyter: python3
 theme: darkly
 ---
 
-# Part 1
+# Part 1 - Taking the Plunge
 
 ## 1.1 Getting started
-
-Sandbox.java
 
 ```java
 public class Sandbox {
@@ -26,6 +24,14 @@ public class Sandbox {
     }
 }
 ```
+
+:::{.callout-important}
+### Programming exercise: Sandbox
+
+**[Sandbox.java](../code/part01-Part01_01.Sandbox/src/main/java/Sandbox.java)**
+:::
+
+{{< pagebreak >}}
 
 ## 1.2 Printing
 
@@ -44,6 +50,12 @@ public class Example {
 ```
 
 Execution of the program starts from the line that follows `public static void main(string[] args) {`, and ends at the curly bracket `}`. In this example, `System.out.println("Text to be printed")` is the only command to be executed.
+
+:::{.callout-important}
+### Programming exercise: Ada Lovelace
+
+**[AdaLovelace.java](../code/part01-Part01_02.AdaLovelace/src/main/java/AdaLovelace.java)**
+:::
 
 :::{.callout-note}
 Running the Program
@@ -68,13 +80,25 @@ public class Ohjelma {
 }
 ```
 
+:::{.callout-important}
+### Programming exercise: Once Upon a Time
+
+**[OnceUponATime.java](../code/part01-Part01_03.OnceUponATime/src/main/java/OnceUponATime.java)**
+:::
+
 :::{.callout-tip}
-In NetBeans, write *sout* on a blank line (within main) and press tab to autocomplete `System.out.println("")`. Quick and easy.
+In NetBeans, write **sout** on a blank line (within main) and press tab to autocomplete `System.out.println("")`. Quick and easy.
+:::
+
+:::{.callout-important}
+### Programming exercise: Dinosaur
+
+**[Dinosaur.java](../code/part01-Part01_04.Dinosaur/src/main/java/Dinosaur.java)**
 :::
 
 ### Terminology and Code Comments
 
-The information to be printed by the print command, i.e., its *parameters* are passed to it by placing them inside the parentheses that follow the command.
+The information to be printed by the print command, i.e., its **parameters** are passed to it by placing them inside the parentheses that follow the command.
 
 Commands are separated with a semicolon `;`. If we wanted to, we could write almost everything on a single line. That would be difficult to understand.
 
@@ -104,6 +128,8 @@ public class Comments {
 }
 ```
 
+{{< pagebreak >}}
+
 ## 1.3 Reading input
 
 Input refers to text written by the user read by the program. Input is always read as a string. For reading input, we'll use the `Scanner` tool that comes with Java.
@@ -119,7 +145,7 @@ public class Program {
         Scanner scanner = new Scanner(System.in);
         
         // We can now use the scanner tool.
-        // This cool is used to read input.
+        // This tool is used to read input.
     }
 }
 ```
@@ -149,6 +175,213 @@ public class Program {
 }
 ```
 
-Input is read with the `scanner` tool's `nextLine()` method. The call `scanner.nextLine()` is left waiting for the user to write something. When user writes something and presses enter, the provided string is assigned to a *string variable* (in this instance `message`). The program is then able to reference the variable `message` later on.
+Input is read with the `scanner` tool's `nextLine()` method. The call `scanner.nextLine()` is left waiting for the user to write something. When user writes something and presses enter, the provided string is assigned to a **string variable** (in this instance `message`). The program is then able to reference the variable `message` later on.
+
+:::{.callout-important}
+### Programming exercise: Message
+
+**[Message.java](../code/part01-Part01_05.Message/src/main/java/Message.java)**
+:::
+
 
 ### Fundamentals of Strings
+
+In practice, variables are named containers that contain information of some specified type and haev a name. A string variable is declared in a program by stating the type of the variable (`String`) and its name (e.g., `myString`). Typically a variable is also assigned  value during its declaration. One can assign a value by following the declaration with an equals sign followed by the value and a semicolon.
+
+```java
+// A string variable called `message`
+String message = "Hello world!";
+```
+
+When a variable is created, a specific container is made available within the program, the contents of which can later be referenced. Variables are referenced by their name.
+
+```java
+String message = "Hello world!";
+System.out.println(message);
+```
+
+A string enclosed in a programming language's quotation marks is called a **string literal**, i.e., a string with a specified value.
+
+#### Concatenation
+
+The string to be printed can be formed from multiple strings using the `+` operator. The same method can be used to join a string literal and the value of a string variable.
+
+```java
+public class Program {
+    
+    public static void main(String[] args) {
+        String message = "Hello world!";
+        
+        System.out.println(message + " ... and the universe!");
+    }
+}
+```
+
+:::{.callout-important}
+### Programming exercise: Hi Ada Lovelace!
+
+**[HiAdaLovelace.java](../code/part01-Part01_06.HiAdaLovelace/src/main/java/HiAdaLovelace.java)**
+:::
+
+#### Reading Strings
+
+The `reader.nextLine();` command reads the user's input and *returns* a string. If we want to use the string in the program, it must be saved to a string variable - `String message = scanner.nextLine();`. A value saved to a variable can be used repeatedly.
+
+```java
+// Introduce the Scanner tool used for reading
+import java.util.Scanner;
+
+public class Program {
+
+    public static void main(String[] args) {
+        
+        // Create the tool for reading, assign it to variable called scanner
+        Scanner scanner = new Scanner(System.in);
+        
+        System.out.println("Write a message: ");
+        
+        // Read the user's string input, save it to program memory
+        //"String message = (user input)"
+        String message = scanner.nextLine();
+        
+        // Print the user input twice
+        System.out.println(message);
+        System.out.println(message);
+    }
+}
+
+```
+
+:::{.callout-important}
+### Programming exercise: Message Three Times
+
+**[MessageThreeTimes.java](../code/part01-Part01_07.MessageThreeTimes/src/main/java/MessageThreeTimes.java)**
+:::
+
+#### Input String as a Part of Output
+
+```java
+import java.util.Scanner;
+
+public class Program {
+    
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        
+        System.out.println("Write something: ");
+        
+        String message = scanner.nextLine();
+        
+        System.out.println("You wrote " + message);
+    }
+}
+
+```
+
+:::{.callout-important}
+### Programming exercise: Greeting
+
+**[Greeting.java](../code/part01-Part01_08.Greeting/src/main/java/Greeting.java)**
+:::
+
+#### Program Execution Waits for Input
+
+When the program's execution comes to a statement that attempts to read input from the user (e.g., `reader.nextline()`), the execution stops until the user has written some input and pressed enter.
+
+```java
+import java.util.Scanner;
+
+public class Program {
+
+    public static void main(String[] args) {
+        // Scanner to read user input
+        Scanner scanner = new Scanner(System.in);
+        
+        // Read in strings and assign to variables
+        System.out.println("Write the first string:");
+        String first = scanner.nextLine();
+        System.out.println("Write the second string:");
+        String second = scanner.nextLine();
+        System.out.println("Write the third string:");
+        String third = scanner.nextLine();
+        
+        // Print user input
+        System.out.println("You wrote:");
+        System.out.println(first);
+        System.out.println(second);
+        System.out.println(third);
+    }
+}
+```
+
+:::{.callout-important}
+### Programming exercise: Conversation
+
+**[Conversation.java](../code/part01-Part01_09.Conversation/src/main/java/Conversation.java)**
+:::
+
+We can form more complicated texts whose content changes depending on the user's input by using more strings.
+
+```java
+import java.util.Scanner;
+
+public class Program {
+
+    public static void main(String[] args) {
+        Scanner reader = new Scanner(System.in);
+        
+        System.out.println("Write the first string:");
+        String first = reader.nextLine();
+        System.out.println("Write the second string:");
+        String second = reader.nextLine();
+        System.out.println("Write the third string:");
+        String third = reader.nextLine();
+        
+        System.out.println("Last string you wrote was " + third + " , which");
+        System.out.println("was preceded by " + second + ".");
+        System.out.println("The first string was " + first + ".");
+        
+        System.out.println("All together: " + first + second + third);
+    }
+}
+```
+:::{.callout-important}
+### Programming exercise: Story
+
+**[Story.java](../code/part01-Part01_10.Story/src/main/java/Story.java)**
+:::
+
+{{< pagebreak >}}
+
+## 1.4 Variables
+
+## 1.5 Calculating with numbers
+
+## 1.6 Conditional statements and conditional operation
+
+## 1.7 Programming in our society
+
+
+# Part 2 - Repetition and Functionality
+
+## 2.1 Recurring problems and patterns to solve them
+
+## 2.2 Repeating functionality
+
+## 2.3 More loops
+
+## 2.4 Methods and dividing the program into smaller parts
+
+## 2.5 End questionnaire
+
+
+# Part 3 - Lists and Arrays and Strings
+
+## 3.1 Discovering errors
+## 3.2 Lists
+## 3.3 Arrays
+## 3.4 Using strings
+## 3.5 Summary
+
+
+

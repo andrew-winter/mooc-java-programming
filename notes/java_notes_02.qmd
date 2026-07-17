@@ -1,0 +1,56 @@
+---
+title: "Java Programming II"
+author: "Andrew Winter"
+toc: true
+toc-depth: 4
+toc-title: Contents
+format:
+  html:
+    code-fold: show
+jupyter: python3
+theme: darkly
+---
+
+# Part 4 - Object-Oriented Programming
+
+## 4.1 Introduction to object-oriented programming
+
+## 4.2 Objects in a list
+
+## 4.3 Files and reading data
+
+## 4.4 Summary
+
+
+
+# Part 5 - Object-Oriented Programming Continued
+
+## 5.1 Learning object-oriented programming
+
+## 5.2 Removing repetitive code (overloading methods and constructors)
+
+## 5.3 Primitive and reference variables
+
+## 5.4 Objects and references
+
+## 5.5 Conclusion
+
+
+
+# Part 6 - Objects and Program Logic
+
+## 6.1 Objects on a list and a list as part of an object
+
+## 6.2 Separating the user interface from program logic
+
+## 6.3 Introduction to testing
+
+## 6.4 Complex programs
+
+# Part 8 - Recap and Hash Maps
+
+
+
+# Part 9 - Inheritance and Interfaces
+
+

@@ -84,20 +84,32 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">Contents</h2>
    
-  <ul>
-  <li><a href="#part-1" id="toc-part-1" class="nav-link active" data-scroll-target="#part-1">Part 1</a>
-  <ul>
+  <ul class="collapse">
+  <li><a href="#part-1---taking-the-plunge" id="toc-part-1---taking-the-plunge" class="nav-link active" data-scroll-target="#part-1---taking-the-plunge">Part 1 - Taking the Plunge</a>
+  <ul class="collapse">
   <li><a href="#getting-started" id="toc-getting-started" class="nav-link" data-scroll-target="#getting-started">1.1 Getting started</a></li>
-  <li><a href="#printing" id="toc-printing" class="nav-link" data-scroll-target="#printing">1.2 Printing</a>
-  <ul class="collapse">
-  <li><a href="#program-boilerplate" id="toc-program-boilerplate" class="nav-link" data-scroll-target="#program-boilerplate">Program Boilerplate</a></li>
-  <li><a href="#printing-multiple-lines" id="toc-printing-multiple-lines" class="nav-link" data-scroll-target="#printing-multiple-lines">Printing Multiple Lines</a></li>
-  <li><a href="#terminology-and-code-comments" id="toc-terminology-and-code-comments" class="nav-link" data-scroll-target="#terminology-and-code-comments">Terminology and Code Comments</a></li>
+  <li><a href="#printing" id="toc-printing" class="nav-link" data-scroll-target="#printing">1.2 Printing</a></li>
+  <li><a href="#reading-input" id="toc-reading-input" class="nav-link" data-scroll-target="#reading-input">1.3 Reading input</a></li>
+  <li><a href="#variables" id="toc-variables" class="nav-link" data-scroll-target="#variables">1.4 Variables</a></li>
+  <li><a href="#calculating-with-numbers" id="toc-calculating-with-numbers" class="nav-link" data-scroll-target="#calculating-with-numbers">1.5 Calculating with numbers</a></li>
+  <li><a href="#conditional-statements-and-conditional-operation" id="toc-conditional-statements-and-conditional-operation" class="nav-link" data-scroll-target="#conditional-statements-and-conditional-operation">1.6 Conditional statements and conditional operation</a></li>
+  <li><a href="#programming-in-our-society" id="toc-programming-in-our-society" class="nav-link" data-scroll-target="#programming-in-our-society">1.7 Programming in our society</a></li>
   </ul></li>
-  <li><a href="#reading-input" id="toc-reading-input" class="nav-link" data-scroll-target="#reading-input">1.3 Reading input</a>
+  <li><a href="#part-2---repetition-and-functionality" id="toc-part-2---repetition-and-functionality" class="nav-link" data-scroll-target="#part-2---repetition-and-functionality">Part 2 - Repetition and Functionality</a>
   <ul class="collapse">
-  <li><a href="#fundamentals-of-strings" id="toc-fundamentals-of-strings" class="nav-link" data-scroll-target="#fundamentals-of-strings">Fundamentals of Strings</a></li>
+  <li><a href="#recurring-problems-and-patterns-to-solve-them" id="toc-recurring-problems-and-patterns-to-solve-them" class="nav-link" data-scroll-target="#recurring-problems-and-patterns-to-solve-them">2.1 Recurring problems and patterns to solve them</a></li>
+  <li><a href="#repeating-functionality" id="toc-repeating-functionality" class="nav-link" data-scroll-target="#repeating-functionality">2.2 Repeating functionality</a></li>
+  <li><a href="#more-loops" id="toc-more-loops" class="nav-link" data-scroll-target="#more-loops">2.3 More loops</a></li>
+  <li><a href="#methods-and-dividing-the-program-into-smaller-parts" id="toc-methods-and-dividing-the-program-into-smaller-parts" class="nav-link" data-scroll-target="#methods-and-dividing-the-program-into-smaller-parts">2.4 Methods and dividing the program into smaller parts</a></li>
+  <li><a href="#end-questionnaire" id="toc-end-questionnaire" class="nav-link" data-scroll-target="#end-questionnaire">2.5 End questionnaire</a></li>
   </ul></li>
+  <li><a href="#part-3---lists-and-arrays-and-strings" id="toc-part-3---lists-and-arrays-and-strings" class="nav-link" data-scroll-target="#part-3---lists-and-arrays-and-strings">Part 3 - Lists and Arrays and Strings</a>
+  <ul class="collapse">
+  <li><a href="#discovering-errors" id="toc-discovering-errors" class="nav-link" data-scroll-target="#discovering-errors">3.1 Discovering errors</a></li>
+  <li><a href="#lists" id="toc-lists" class="nav-link" data-scroll-target="#lists">3.2 Lists</a></li>
+  <li><a href="#arrays" id="toc-arrays" class="nav-link" data-scroll-target="#arrays">3.3 Arrays</a></li>
+  <li><a href="#using-strings" id="toc-using-strings" class="nav-link" data-scroll-target="#using-strings">3.4 Using strings</a></li>
+  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary">3.5 Summary</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -129,19 +141,31 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<section id="part-1" class="level1">
-<h1>Part 1</h1>
+<section id="part-1---taking-the-plunge" class="level1">
+<h1>Part 1 - Taking the Plunge</h1>
 <section id="getting-started" class="level2">
 <h2 class="anchored" data-anchor-id="getting-started">1.1 Getting started</h2>
-<p>Sandbox.java</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode java code-with-copy"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="kw">public</span> <span class="kw">class</span> Sandbox <span class="op">{</span></span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    <span class="kw">public</span> <span class="dt">static</span> <span class="dt">void</span> <span class="fu">main</span><span class="op">(</span><span class="bu">String</span><span class="op">[]</span> args<span class="op">)</span> <span class="op">{</span></span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>        <span class="co">// Write your program here</span></span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"Hello, world!"</span><span class="op">);</span></span>
-<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode java code-with-copy"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">public</span> <span class="kw">class</span> Sandbox <span class="op">{</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    <span class="kw">public</span> <span class="dt">static</span> <span class="dt">void</span> <span class="fu">main</span><span class="op">(</span><span class="bu">String</span><span class="op">[]</span> args<span class="op">)</span> <span class="op">{</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>        <span class="co">// Write your program here</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"Hello, world!"</span><span class="op">);</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Programming exercise: Sandbox
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong><a href="../code/part01-Part01_01.Sandbox/src/main/java/Sandbox.java">Sandbox.java</a></strong></p>
+</div>
+</div>
+<div style="page-break-after: always;"></div>
 </section>
 <section id="printing" class="level2">
 <h2 class="anchored" data-anchor-id="printing">1.2 Printing</h2>
@@ -156,6 +180,19 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
 <span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Execution of the program starts from the line that follows <code>public static void main(string[] args) {</code>, and ends at the curly bracket <code>}</code>. In this example, <code>System.out.println("Text to be printed")</code> is the only command to be executed.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Programming exercise: Ada Lovelace
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong><a href="../code/part01-Part01_02.AdaLovelace/src/main/java/AdaLovelace.java">AdaLovelace.java</a></strong></p>
+</div>
+</div>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -182,6 +219,19 @@ Note
 <span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"... and the universe!"</span><span class="op">);</span></span>
 <span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
 <span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Programming exercise: Once Upon a Time
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong><a href="../code/part01-Part01_03.OnceUponATime/src/main/java/OnceUponATime.java">OnceUponATime.java</a></strong></p>
+</div>
+</div>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -192,13 +242,26 @@ Tip
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>In NetBeans, write <em>sout</em> on a blank line (within main) and press tab to autocomplete <code>System.out.println("")</code>. Quick and easy.</p>
+<p>In NetBeans, write <strong>sout</strong> on a blank line (within main) and press tab to autocomplete <code>System.out.println("")</code>. Quick and easy.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Programming exercise: Dinosaur
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong><a href="../code/part01-Part01_04.Dinosaur/src/main/java/Dinosaur.java">Dinosaur.java</a></strong></p>
 </div>
 </div>
 </section>
 <section id="terminology-and-code-comments" class="level3">
 <h3 class="anchored" data-anchor-id="terminology-and-code-comments">Terminology and Code Comments</h3>
-<p>The information to be printed by the print command, i.e., its <em>parameters</em> are passed to it by placing them inside the parentheses that follow the command.</p>
+<p>The information to be printed by the print command, i.e., its <strong>parameters</strong> are passed to it by placing them inside the parentheses that follow the command.</p>
 <p>Commands are separated with a semicolon <code>;</code>. If we wanted to, we could write almost everything on a single line. That would be difficult to understand.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode java code-with-copy"><code class="sourceCode java"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"Hello "</span><span class="op">);</span> <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"world "</span><span class="op">);</span> <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"!</span><span class="sc">\n</span><span class="st">"</span><span class="op">);</span> </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Single-line comments are marked with two slashes <code>//</code>.</p>
@@ -218,6 +281,7 @@ Tip
 <span id="cb5-13"><a href="#cb5-13" aria-hidden="true" tabindex="-1"></a>        <span class="co">// System.out.println("Trying stuff out")</span></span>
 <span id="cb5-14"><a href="#cb5-14" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
 <span id="cb5-15"><a href="#cb5-15" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div style="page-break-after: always;"></div>
 </section>
 </section>
 <section id="reading-input" class="level2">
@@ -232,7 +296,7 @@ Tip
 <span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>        <span class="bu">Scanner</span> scanner <span class="op">=</span> <span class="kw">new</span> <span class="bu">Scanner</span><span class="op">(</span><span class="bu">System</span><span class="op">.</span><span class="fu">in</span><span class="op">);</span></span>
 <span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>        </span>
 <span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a>        <span class="co">// We can now use the scanner tool.</span></span>
-<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a>        <span class="co">// This cool is used to read input.</span></span>
+<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a>        <span class="co">// This tool is used to read input.</span></span>
 <span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
 <span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Below is an example of a program which asks for user input, reads the string entered by the user, and then prints it.</p>
@@ -256,10 +320,247 @@ Tip
 <span id="cb7-18"><a href="#cb7-18" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span>message<span class="op">);</span></span>
 <span id="cb7-19"><a href="#cb7-19" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
 <span id="cb7-20"><a href="#cb7-20" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Input is read with the <code>scanner</code> tool’s <code>nextLine()</code> method. The call <code>scanner.nextLine()</code> is left waiting for the user to write something. When user writes something and presses enter, the provided string is assigned to a <em>string variable</em> (in this instance <code>message</code>). The program is then able to reference the variable <code>message</code> later on.</p>
+<p>Input is read with the <code>scanner</code> tool’s <code>nextLine()</code> method. The call <code>scanner.nextLine()</code> is left waiting for the user to write something. When user writes something and presses enter, the provided string is assigned to a <strong>string variable</strong> (in this instance <code>message</code>). The program is then able to reference the variable <code>message</code> later on.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Programming exercise: Message
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong><a href="../code/part01-Part01_05.Message/src/main/java/Message.java">Message.java</a></strong></p>
+</div>
+</div>
 <section id="fundamentals-of-strings" class="level3">
 <h3 class="anchored" data-anchor-id="fundamentals-of-strings">Fundamentals of Strings</h3>
+<p>In practice, variables are named containers that contain information of some specified type and haev a name. A string variable is declared in a program by stating the type of the variable (<code>String</code>) and its name (e.g., <code>myString</code>). Typically a variable is also assigned value during its declaration. One can assign a value by following the declaration with an equals sign followed by the value and a semicolon.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode java code-with-copy"><code class="sourceCode java"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="co">// A string variable called `message`</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="bu">String</span> message <span class="op">=</span> <span class="st">"Hello world!"</span><span class="op">;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>When a variable is created, a specific container is made available within the program, the contents of which can later be referenced. Variables are referenced by their name.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode java code-with-copy"><code class="sourceCode java"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="bu">String</span> message <span class="op">=</span> <span class="st">"Hello world!"</span><span class="op">;</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span>message<span class="op">);</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>A string enclosed in a programming language’s quotation marks is called a <strong>string literal</strong>, i.e., a string with a specified value.</p>
+<section id="concatenation" class="level4">
+<h4 class="anchored" data-anchor-id="concatenation">Concatenation</h4>
+<p>The string to be printed can be formed from multiple strings using the <code>+</code> operator. The same method can be used to join a string literal and the value of a string variable.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode java code-with-copy"><code class="sourceCode java"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="kw">public</span> <span class="kw">class</span> Program <span class="op">{</span></span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>    <span class="kw">public</span> <span class="dt">static</span> <span class="dt">void</span> <span class="fu">main</span><span class="op">(</span><span class="bu">String</span><span class="op">[]</span> args<span class="op">)</span> <span class="op">{</span></span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>        <span class="bu">String</span> message <span class="op">=</span> <span class="st">"Hello world!"</span><span class="op">;</span></span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span>message <span class="op">+</span> <span class="st">" ... and the universe!"</span><span class="op">);</span></span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
+<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Programming exercise: Hi Ada Lovelace!
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong><a href="../code/part01-Part01_06.HiAdaLovelace/src/main/java/HiAdaLovelace.java">HiAdaLovelace.java</a></strong></p>
+</div>
+</div>
 </section>
+<section id="reading-strings" class="level4">
+<h4 class="anchored" data-anchor-id="reading-strings">Reading Strings</h4>
+<p>The <code>reader.nextLine();</code> command reads the user’s input and <em>returns</em> a string. If we want to use the string in the program, it must be saved to a string variable - <code>String message = scanner.nextLine();</code>. A value saved to a variable can be used repeatedly.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode java code-with-copy"><code class="sourceCode java"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="co">// Introduce the Scanner tool used for reading</span></span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a><span class="kw">import</span> <span class="im">java</span><span class="op">.</span><span class="im">util</span><span class="op">.</span><span class="im">Scanner</span><span class="op">;</span></span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a><span class="kw">public</span> <span class="kw">class</span> Program <span class="op">{</span></span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a>    <span class="kw">public</span> <span class="dt">static</span> <span class="dt">void</span> <span class="fu">main</span><span class="op">(</span><span class="bu">String</span><span class="op">[]</span> args<span class="op">)</span> <span class="op">{</span></span>
+<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a>        <span class="co">// Create the tool for reading, assign it to variable called scanner</span></span>
+<span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a>        <span class="bu">Scanner</span> scanner <span class="op">=</span> <span class="kw">new</span> <span class="bu">Scanner</span><span class="op">(</span><span class="bu">System</span><span class="op">.</span><span class="fu">in</span><span class="op">);</span></span>
+<span id="cb11-10"><a href="#cb11-10" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb11-11"><a href="#cb11-11" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"Write a message: "</span><span class="op">);</span></span>
+<span id="cb11-12"><a href="#cb11-12" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb11-13"><a href="#cb11-13" aria-hidden="true" tabindex="-1"></a>        <span class="co">// Read the user's string input, save it to program memory</span></span>
+<span id="cb11-14"><a href="#cb11-14" aria-hidden="true" tabindex="-1"></a>        <span class="co">//"String message = (user input)"</span></span>
+<span id="cb11-15"><a href="#cb11-15" aria-hidden="true" tabindex="-1"></a>        <span class="bu">String</span> message <span class="op">=</span> scanner<span class="op">.</span><span class="fu">nextLine</span><span class="op">();</span></span>
+<span id="cb11-16"><a href="#cb11-16" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb11-17"><a href="#cb11-17" aria-hidden="true" tabindex="-1"></a>        <span class="co">// Print the user input twice</span></span>
+<span id="cb11-18"><a href="#cb11-18" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span>message<span class="op">);</span></span>
+<span id="cb11-19"><a href="#cb11-19" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span>message<span class="op">);</span></span>
+<span id="cb11-20"><a href="#cb11-20" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
+<span id="cb11-21"><a href="#cb11-21" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Programming exercise: Message Three Times
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong><a href="../code/part01-Part01_07.MessageThreeTimes/src/main/java/MessageThreeTimes.java">MessageThreeTimes.java</a></strong></p>
+</div>
+</div>
+</section>
+<section id="input-string-as-a-part-of-output" class="level4">
+<h4 class="anchored" data-anchor-id="input-string-as-a-part-of-output">Input String as a Part of Output</h4>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode java code-with-copy"><code class="sourceCode java"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="kw">import</span> <span class="im">java</span><span class="op">.</span><span class="im">util</span><span class="op">.</span><span class="im">Scanner</span><span class="op">;</span></span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a><span class="kw">public</span> <span class="kw">class</span> Program <span class="op">{</span></span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>    <span class="kw">public</span> <span class="dt">static</span> <span class="dt">void</span> <span class="fu">main</span><span class="op">(</span><span class="bu">String</span><span class="op">[]</span> args<span class="op">)</span> <span class="op">{</span></span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>        <span class="bu">Scanner</span> scanner <span class="op">=</span> <span class="kw">new</span> <span class="bu">Scanner</span><span class="op">(</span><span class="bu">System</span><span class="op">.</span><span class="fu">in</span><span class="op">);</span></span>
+<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"Write something: "</span><span class="op">);</span></span>
+<span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-10"><a href="#cb12-10" aria-hidden="true" tabindex="-1"></a>        <span class="bu">String</span> message <span class="op">=</span> scanner<span class="op">.</span><span class="fu">nextLine</span><span class="op">();</span></span>
+<span id="cb12-11"><a href="#cb12-11" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-12"><a href="#cb12-12" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"You wrote "</span> <span class="op">+</span> message<span class="op">);</span></span>
+<span id="cb12-13"><a href="#cb12-13" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
+<span id="cb12-14"><a href="#cb12-14" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Programming exercise: Greeting
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong><a href="../code/part01-Part01_08.Greeting/src/main/java/Greeting.java">Greeting.java</a></strong></p>
+</div>
+</div>
+</section>
+<section id="program-execution-waits-for-input" class="level4">
+<h4 class="anchored" data-anchor-id="program-execution-waits-for-input">Program Execution Waits for Input</h4>
+<p>When the program’s execution comes to a statement that attempts to read input from the user (e.g., <code>reader.nextline()</code>), the execution stops until the user has written some input and pressed enter.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode java code-with-copy"><code class="sourceCode java"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="kw">import</span> <span class="im">java</span><span class="op">.</span><span class="im">util</span><span class="op">.</span><span class="im">Scanner</span><span class="op">;</span></span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a><span class="kw">public</span> <span class="kw">class</span> Program <span class="op">{</span></span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a>    <span class="kw">public</span> <span class="dt">static</span> <span class="dt">void</span> <span class="fu">main</span><span class="op">(</span><span class="bu">String</span><span class="op">[]</span> args<span class="op">)</span> <span class="op">{</span></span>
+<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a>        <span class="co">// Scanner to read user input</span></span>
+<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a>        <span class="bu">Scanner</span> scanner <span class="op">=</span> <span class="kw">new</span> <span class="bu">Scanner</span><span class="op">(</span><span class="bu">System</span><span class="op">.</span><span class="fu">in</span><span class="op">);</span></span>
+<span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a>        <span class="co">// Read in strings and assign to variables</span></span>
+<span id="cb13-10"><a href="#cb13-10" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"Write the first string:"</span><span class="op">);</span></span>
+<span id="cb13-11"><a href="#cb13-11" aria-hidden="true" tabindex="-1"></a>        <span class="bu">String</span> first <span class="op">=</span> scanner<span class="op">.</span><span class="fu">nextLine</span><span class="op">();</span></span>
+<span id="cb13-12"><a href="#cb13-12" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"Write the second string:"</span><span class="op">);</span></span>
+<span id="cb13-13"><a href="#cb13-13" aria-hidden="true" tabindex="-1"></a>        <span class="bu">String</span> second <span class="op">=</span> scanner<span class="op">.</span><span class="fu">nextLine</span><span class="op">();</span></span>
+<span id="cb13-14"><a href="#cb13-14" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"Write the third string:"</span><span class="op">);</span></span>
+<span id="cb13-15"><a href="#cb13-15" aria-hidden="true" tabindex="-1"></a>        <span class="bu">String</span> third <span class="op">=</span> scanner<span class="op">.</span><span class="fu">nextLine</span><span class="op">();</span></span>
+<span id="cb13-16"><a href="#cb13-16" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb13-17"><a href="#cb13-17" aria-hidden="true" tabindex="-1"></a>        <span class="co">// Print user input</span></span>
+<span id="cb13-18"><a href="#cb13-18" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"You wrote:"</span><span class="op">);</span></span>
+<span id="cb13-19"><a href="#cb13-19" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span>first<span class="op">);</span></span>
+<span id="cb13-20"><a href="#cb13-20" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span>second<span class="op">);</span></span>
+<span id="cb13-21"><a href="#cb13-21" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span>third<span class="op">);</span></span>
+<span id="cb13-22"><a href="#cb13-22" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
+<span id="cb13-23"><a href="#cb13-23" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Programming exercise: Conversation
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong><a href="../code/part01-Part01_09.Conversation/src/main/java/Conversation.java">Conversation.java</a></strong></p>
+</div>
+</div>
+<p>We can form more complicated texts whose content changes depending on the user’s input by using more strings.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode java code-with-copy"><code class="sourceCode java"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="kw">import</span> <span class="im">java</span><span class="op">.</span><span class="im">util</span><span class="op">.</span><span class="im">Scanner</span><span class="op">;</span></span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a><span class="kw">public</span> <span class="kw">class</span> Program <span class="op">{</span></span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>    <span class="kw">public</span> <span class="dt">static</span> <span class="dt">void</span> <span class="fu">main</span><span class="op">(</span><span class="bu">String</span><span class="op">[]</span> args<span class="op">)</span> <span class="op">{</span></span>
+<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>        <span class="bu">Scanner</span> reader <span class="op">=</span> <span class="kw">new</span> <span class="bu">Scanner</span><span class="op">(</span><span class="bu">System</span><span class="op">.</span><span class="fu">in</span><span class="op">);</span></span>
+<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"Write the first string:"</span><span class="op">);</span></span>
+<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>        <span class="bu">String</span> first <span class="op">=</span> reader<span class="op">.</span><span class="fu">nextLine</span><span class="op">();</span></span>
+<span id="cb14-10"><a href="#cb14-10" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"Write the second string:"</span><span class="op">);</span></span>
+<span id="cb14-11"><a href="#cb14-11" aria-hidden="true" tabindex="-1"></a>        <span class="bu">String</span> second <span class="op">=</span> reader<span class="op">.</span><span class="fu">nextLine</span><span class="op">();</span></span>
+<span id="cb14-12"><a href="#cb14-12" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"Write the third string:"</span><span class="op">);</span></span>
+<span id="cb14-13"><a href="#cb14-13" aria-hidden="true" tabindex="-1"></a>        <span class="bu">String</span> third <span class="op">=</span> reader<span class="op">.</span><span class="fu">nextLine</span><span class="op">();</span></span>
+<span id="cb14-14"><a href="#cb14-14" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb14-15"><a href="#cb14-15" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"Last string you wrote was "</span> <span class="op">+</span> third <span class="op">+</span> <span class="st">" , which"</span><span class="op">);</span></span>
+<span id="cb14-16"><a href="#cb14-16" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"was preceded by "</span> <span class="op">+</span> second <span class="op">+</span> <span class="st">"."</span><span class="op">);</span></span>
+<span id="cb14-17"><a href="#cb14-17" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"The first string was "</span> <span class="op">+</span> first <span class="op">+</span> <span class="st">"."</span><span class="op">);</span></span>
+<span id="cb14-18"><a href="#cb14-18" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb14-19"><a href="#cb14-19" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"All together: "</span> <span class="op">+</span> first <span class="op">+</span> second <span class="op">+</span> third<span class="op">);</span></span>
+<span id="cb14-20"><a href="#cb14-20" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
+<span id="cb14-21"><a href="#cb14-21" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Programming exercise: Story
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong><a href="../code/part01-Part01_10.Story/src/main/java/Story.java">Story.java</a></strong></p>
+</div>
+</div>
+<div style="page-break-after: always;"></div>
+</section>
+</section>
+</section>
+<section id="variables" class="level2">
+<h2 class="anchored" data-anchor-id="variables">1.4 Variables</h2>
+</section>
+<section id="calculating-with-numbers" class="level2">
+<h2 class="anchored" data-anchor-id="calculating-with-numbers">1.5 Calculating with numbers</h2>
+</section>
+<section id="conditional-statements-and-conditional-operation" class="level2">
+<h2 class="anchored" data-anchor-id="conditional-statements-and-conditional-operation">1.6 Conditional statements and conditional operation</h2>
+</section>
+<section id="programming-in-our-society" class="level2">
+<h2 class="anchored" data-anchor-id="programming-in-our-society">1.7 Programming in our society</h2>
+</section>
+</section>
+<section id="part-2---repetition-and-functionality" class="level1">
+<h1>Part 2 - Repetition and Functionality</h1>
+<section id="recurring-problems-and-patterns-to-solve-them" class="level2">
+<h2 class="anchored" data-anchor-id="recurring-problems-and-patterns-to-solve-them">2.1 Recurring problems and patterns to solve them</h2>
+</section>
+<section id="repeating-functionality" class="level2">
+<h2 class="anchored" data-anchor-id="repeating-functionality">2.2 Repeating functionality</h2>
+</section>
+<section id="more-loops" class="level2">
+<h2 class="anchored" data-anchor-id="more-loops">2.3 More loops</h2>
+</section>
+<section id="methods-and-dividing-the-program-into-smaller-parts" class="level2">
+<h2 class="anchored" data-anchor-id="methods-and-dividing-the-program-into-smaller-parts">2.4 Methods and dividing the program into smaller parts</h2>
+</section>
+<section id="end-questionnaire" class="level2">
+<h2 class="anchored" data-anchor-id="end-questionnaire">2.5 End questionnaire</h2>
+</section>
+</section>
+<section id="part-3---lists-and-arrays-and-strings" class="level1">
+<h1>Part 3 - Lists and Arrays and Strings</h1>
+<section id="discovering-errors" class="level2">
+<h2 class="anchored" data-anchor-id="discovering-errors">3.1 Discovering errors</h2>
+</section>
+<section id="lists" class="level2">
+<h2 class="anchored" data-anchor-id="lists">3.2 Lists</h2>
+</section>
+<section id="arrays" class="level2">
+<h2 class="anchored" data-anchor-id="arrays">3.3 Arrays</h2>
+</section>
+<section id="using-strings" class="level2">
+<h2 class="anchored" data-anchor-id="using-strings">3.4 Using strings</h2>
+</section>
+<section id="summary" class="level2">
+<h2 class="anchored" data-anchor-id="summary">3.5 Summary</h2>
 </section>
 </section>
 
