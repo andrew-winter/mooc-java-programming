@@ -1,8 +1,8 @@
 ---
-title: "Java Programming I"
+title: "Java Programming I - Part 1"
 author: "Andrew Winter"
 toc: true
-toc-depth: 2
+toc-depth: 4
 toc-title: Contents
 format:
   html:
@@ -26,7 +26,7 @@ public class Sandbox {
 ```
 
 :::{.callout-important}
-### Programming exercise: Sandbox
+#### Programming exercise: Sandbox
 
 **[Sandbox.java](../code/part01-Part01_01.Sandbox/src/main/java/Sandbox.java)**
 :::
@@ -52,7 +52,7 @@ public class Example {
 Execution of the program starts from the line that follows `public static void main(string[] args) {`, and ends at the curly bracket `}`. In this example, `System.out.println("Text to be printed")` is the only command to be executed.
 
 :::{.callout-important}
-### Programming exercise: Ada Lovelace
+#### Programming exercise: Ada Lovelace
 
 **[AdaLovelace.java](../code/part01-Part01_02.AdaLovelace/src/main/java/AdaLovelace.java)**
 :::
@@ -81,7 +81,7 @@ public class Ohjelma {
 ```
 
 :::{.callout-important}
-### Programming exercise: Once Upon a Time
+#### Programming exercise: Once Upon a Time
 
 **[OnceUponATime.java](../code/part01-Part01_03.OnceUponATime/src/main/java/OnceUponATime.java)**
 :::
@@ -91,7 +91,7 @@ In NetBeans, write **sout** on a blank line (within main) and press tab to autoc
 :::
 
 :::{.callout-important}
-### Programming exercise: Dinosaur
+#### Programming exercise: Dinosaur
 
 **[Dinosaur.java](../code/part01-Part01_04.Dinosaur/src/main/java/Dinosaur.java)**
 :::
@@ -178,7 +178,7 @@ public class Program {
 Input is read with the `scanner` tool's `nextLine()` method. The call `scanner.nextLine()` is left waiting for the user to write something. When user writes something and presses enter, the provided string is assigned to a **string variable** (in this instance `message`). The program is then able to reference the variable `message` later on.
 
 :::{.callout-important}
-### Programming exercise: Message
+#### Programming exercise: Message
 
 **[Message.java](../code/part01-Part01_05.Message/src/main/java/Message.java)**
 :::
@@ -218,7 +218,7 @@ public class Program {
 ```
 
 :::{.callout-important}
-### Programming exercise: Hi Ada Lovelace!
+#### Programming exercise: Hi Ada Lovelace!
 
 **[HiAdaLovelace.java](../code/part01-Part01_06.HiAdaLovelace/src/main/java/HiAdaLovelace.java)**
 :::
@@ -253,7 +253,7 @@ public class Program {
 ```
 
 :::{.callout-important}
-### Programming exercise: Message Three Times
+#### Programming exercise: Message Three Times
 
 **[MessageThreeTimes.java](../code/part01-Part01_07.MessageThreeTimes/src/main/java/MessageThreeTimes.java)**
 :::
@@ -279,7 +279,7 @@ public class Program {
 ```
 
 :::{.callout-important}
-### Programming exercise: Greeting
+#### Programming exercise: Greeting
 
 **[Greeting.java](../code/part01-Part01_08.Greeting/src/main/java/Greeting.java)**
 :::
@@ -315,7 +315,7 @@ public class Program {
 ```
 
 :::{.callout-important}
-### Programming exercise: Conversation
+#### Programming exercise: Conversation
 
 **[Conversation.java](../code/part01-Part01_09.Conversation/src/main/java/Conversation.java)**
 :::
@@ -346,7 +346,7 @@ public class Program {
 }
 ```
 :::{.callout-important}
-### Programming exercise: Story
+#### Programming exercise: Story
 
 **[Story.java](../code/part01-Part01_10.Story/src/main/java/Story.java)**
 :::
@@ -355,33 +355,247 @@ public class Program {
 
 ## 1.4 Variables
 
+A variable can be thought of as a container in which information of a given type can be stored. Examples include `String`, `int`, `double`, and `boolean`.
+
+```java
+int months = 12;
+
+String text = "contains text"
+int wholeNumber = 123;
+double floatingPoint = 3.141592653;
+boolean trueOrFalse = true;
+
+System.out.println("Text variable: " + text);
+System.out.println("Integer variable: " + wholeNumber);
+System.out.println("Floating-point variable: " + floatingPoint);
+System.out.println("Boolean: " + trueOrFalse);
+```
+
+:::{.callout-important}
+#### Programming exercise: Various Variables
+
+**[VariousVariables.java](../code/part01-Part01_11.VariousVariables/src/main/java/VariousVariables.java)**
+:::
+
+Variable names are unique. The `Example` class below is faulty as it attempts to create the `pi` variable twice. The variable is created the *first* time it is declared.
+
+```java
+public class Example {
+    public static void main(String[] args) {
+        double pi = 3.14;
+        double pi = 3.141592653;
+        
+        System.out.println("The value of pi is: " + pi);
+    }
+}
+```
+
+The variable type is stated when the variable is first declared. When a new value is assigned to the variable, the type is no longer declared.
+
+```java
+int value = 10;
+System.out.println(value);
+value = 4;
+System.out.println(value);
+```
+
+#### Changing a Value Assigned to a Variable
+
+A variable exists from the moment of its declaration, and its initial value is preserved until another value is assigned to it. Remember, the variable type is only stated during the initial variable declaration, e.g., `int number = 123; number = 42;`
+
+A "named container" is created for each variable. The value on the right side of the equals sign is copied into this named container.
+
+When a variable is referenced by name in a program, its value is retrieved from a container that has the corresponding name.
+
+When a *new* value is assigned to a variable (e.g., `number = 42`), a check is run to see whether a container with the given name already exists. If one does, the new value is copied in the place of the old value, and the old value disappears. If a container is *not* found, the program execution ends in an error message, or it fails to run. 
+
+A variable can only hold one value at a time.
+
+### Variable's Type Persists
+
+Variable's type cannot be changed once declared. A boolean cannot be assigned to a variable of the integer type, nor the other way around.
+
+Exceptions exist. An **integer** can be assigned to **double** variable, since Java knows how to convert an integer to a double during assignment.
+
+```java
+double floatingPoint = 0.42
+floatingPoint = 1; // Works
+
+in value = 10;
+floatingPoint = value; // Also works
+```
+
+:::{.callout-important}
+A floating-point value ***cannot*** be assigned to an integer variable.
+
+The intent is to prevent developers from making errors that lead to loss of information.
+:::
+
+### Naming Variables
+
+Naming variables is a fundamental aspect of describing a program.
+
+```java
+// Very unclear
+double a = 3.14;
+double b = 22.0;
+double c = a * b * b
+System.out.println(c);
+
+// Readable, descriptive, intuitive; does the same thing
+double pi = 3.14;
+double radius = 22.0;
+double surfaceArea = pi * radius * radius;
+System.out.println(surfaceArea);
+```
+
+:::{.callout-tip}
+### Variables Express the Program and the Problem to Be Solved
+:::
+
+The convention in Java is to use camelCase. 
+
+E.g. `int camelCaseVariable = 7;`
+
+```java
+// Permissible Variable Names
+lastDayOfMonth = 20
+firstYear = 1952
+name = "Essi"
+
+// Impermissible Variable Names
+// last day of month
+// 1day
+// beware!
+// 1920
+```
+
+### The Type of the Variable Informs of Possible Values
+
+| Type            | Example                 | Accepted values             |
+|-----------------|-------------------------|-----------------------------|
+| Whole number    | `int value = 4;`        | -2147483648 - 2147483647    |
+| Floating-point  | `double value = 4.2;`   | Decimals up to ~`2**1023`   |
+| `String`        | `String text = "Hi!";`  | Text enclosed in `" "`      |
+| True or false   | `boolean right = true;` | The value `true` or `false` |
+
+:::{.callout-info}
+When a decimal number is represented with a floating-point number, the value can be inaccurate as floating-points are incapable of representing all decimal numbers.
+
+The reasons behind this are explored in a computer organization course.
+:::
+
+### Reading Different Variable Types from User
+
+So far, user input has always been read as a string with the `nextLine` command of the Scanner helper method.
+
+```java
+import java.util.Scanner;
+...
+        Scanner reader = new Scanner(System.in);
+        System.out.println("Write text and press enter: ");
+        String text = reader.nextLine();
+        System.out.println("You wrote " + text);
+```
+
+#### Reading Integers
+
+The `Integer.valueOf` command converts a string to an integer. It takes the string containing the value to be converted as a parameter.
+
+```java
+String valueAsString = "42";
+int value = Integer.valueOf(valueAsString);
+System.out.println(value);
+```
+
+When using a Scanner object, the reading of the value is usually inserted *directly* into the type conversion.
+
+```java
+import java.util.Scanner;
+
+public class Program {
+
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        
+        System.out.println("Write a value ");
+        int value = Integer.valueOf(scanner.nextLine());
+        System.out.println("You wrote " + value);
+    }
+}
+```
+
+:::{.callout-important}
+#### Programming exercise: Integer Input
+
+**[IntegerInput.java](../code/part01-Part01_12.IntegerInput/src/main/java/IntegerInput.java)**
+:::
+
+#### Reading Doubles
+
+The `Double.valueOf` command converts a string to a double. It takes the string containing the value to be converted as a parameter.
+
+```java
+String valueAsString = "42.42";
+double value = Double.valueOf(valueAsString);
+System.out.println(value);
+```
+
+It's also possible to read an integer value into a double. In this case, the value is converted automatically to type double.
+
+:::{.callout-important}
+#### Programming exercise: Double Input
+
+**[DoubleInput.java](../code/part01-Part01_13.DoubleInput/src/main/java/DoubleInput.java)**
+:::
+
+#### Reading Booleans
+
+The `Boolean.valueOf` command converts a string to a boolean.
+
+To convert to a boolean, the string must be "true" if we want the boolean to be `true`. Here, the case is insensitive, e.g, "tRuE" turns into boolean `true`.
+
+All other strings turn into the boolean `false`.
+
+```java
+boolean value = Boolean.valueOf(scanner.nextLine());
+```
+
+:::{.callout-important}
+#### Programming exercise: Boolean Input
+
+**[BooleanInput.java](../code/part01-Part01_14.BooleanInput/src/main/java/BooleanInput.java)**
+:::
+
+#### Summary
+
+```java
+import java.util.Scanner;
+
+public class Program {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        String text = scanner.nextLine();
+        int integer = Integer.valueOf(scanner.nextLine());
+        boolean trueOrFalse = Boolean.valueOf(scanner.nextLine());
+        
+        // etc.
+    }
+}
+```
+
+:::{.callout-important}
+#### Programming exercise: Different Types of Input
+
+**[DifferentTypesOfInput.java](../code/part01-Part01_15.DifferentTypesOfInput/src/main/java/DifferentTypesOfInput.java)**
+:::
+
+{{< pagebreak >}}
+
 ## 1.5 Calculating with numbers
 
 ## 1.6 Conditional statements and conditional operation
 
 ## 1.7 Programming in our society
-
-
-# Part 2 - Repetition and Functionality
-
-## 2.1 Recurring problems and patterns to solve them
-
-## 2.2 Repeating functionality
-
-## 2.3 More loops
-
-## 2.4 Methods and dividing the program into smaller parts
-
-## 2.5 End questionnaire
-
-
-# Part 3 - Lists and Arrays and Strings
-
-## 3.1 Discovering errors
-## 3.2 Lists
-## 3.3 Arrays
-## 3.4 Using strings
-## 3.5 Summary
-
 
 

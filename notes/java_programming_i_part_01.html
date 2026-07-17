@@ -8,7 +8,7 @@
 
 <meta name="author" content="Andrew Winter">
 
-<title>Java Programming I</title>
+<title>Java Programming I - Part 1</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -62,17 +62,17 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </style>
 
 
-<script src="java_notes_01_files/libs/clipboard/clipboard.min.js"></script>
-<script src="java_notes_01_files/libs/quarto-html/quarto.js" type="module"></script>
-<script src="java_notes_01_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="java_notes_01_files/libs/quarto-html/popper.min.js"></script>
-<script src="java_notes_01_files/libs/quarto-html/tippy.umd.min.js"></script>
-<script src="java_notes_01_files/libs/quarto-html/anchor.min.js"></script>
-<link href="java_notes_01_files/libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="java_notes_01_files/libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="java_notes_01_files/libs/bootstrap/bootstrap.min.js"></script>
-<link href="java_notes_01_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="java_notes_01_files/libs/bootstrap/bootstrap-121aa9cbd7df54caec5acebf1a349e6f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<script src="java_programming_i_part_01_files/libs/clipboard/clipboard.min.js"></script>
+<script src="java_programming_i_part_01_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="java_programming_i_part_01_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="java_programming_i_part_01_files/libs/quarto-html/popper.min.js"></script>
+<script src="java_programming_i_part_01_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="java_programming_i_part_01_files/libs/quarto-html/anchor.min.js"></script>
+<link href="java_programming_i_part_01_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="java_programming_i_part_01_files/libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="java_programming_i_part_01_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="java_programming_i_part_01_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="java_programming_i_part_01_files/libs/bootstrap/bootstrap-121aa9cbd7df54caec5acebf1a349e6f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 
 
 </head>
@@ -84,32 +84,43 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">Contents</h2>
    
-  <ul class="collapse">
+  <ul>
   <li><a href="#part-1---taking-the-plunge" id="toc-part-1---taking-the-plunge" class="nav-link active" data-scroll-target="#part-1---taking-the-plunge">Part 1 - Taking the Plunge</a>
-  <ul class="collapse">
+  <ul>
   <li><a href="#getting-started" id="toc-getting-started" class="nav-link" data-scroll-target="#getting-started">1.1 Getting started</a></li>
-  <li><a href="#printing" id="toc-printing" class="nav-link" data-scroll-target="#printing">1.2 Printing</a></li>
-  <li><a href="#reading-input" id="toc-reading-input" class="nav-link" data-scroll-target="#reading-input">1.3 Reading input</a></li>
-  <li><a href="#variables" id="toc-variables" class="nav-link" data-scroll-target="#variables">1.4 Variables</a></li>
+  <li><a href="#printing" id="toc-printing" class="nav-link" data-scroll-target="#printing">1.2 Printing</a>
+  <ul class="collapse">
+  <li><a href="#program-boilerplate" id="toc-program-boilerplate" class="nav-link" data-scroll-target="#program-boilerplate">Program Boilerplate</a></li>
+  <li><a href="#printing-multiple-lines" id="toc-printing-multiple-lines" class="nav-link" data-scroll-target="#printing-multiple-lines">Printing Multiple Lines</a></li>
+  <li><a href="#terminology-and-code-comments" id="toc-terminology-and-code-comments" class="nav-link" data-scroll-target="#terminology-and-code-comments">Terminology and Code Comments</a></li>
+  </ul></li>
+  <li><a href="#reading-input" id="toc-reading-input" class="nav-link" data-scroll-target="#reading-input">1.3 Reading input</a>
+  <ul class="collapse">
+  <li><a href="#fundamentals-of-strings" id="toc-fundamentals-of-strings" class="nav-link" data-scroll-target="#fundamentals-of-strings">Fundamentals of Strings</a>
+  <ul class="collapse">
+  <li><a href="#concatenation" id="toc-concatenation" class="nav-link" data-scroll-target="#concatenation">Concatenation</a></li>
+  <li><a href="#reading-strings" id="toc-reading-strings" class="nav-link" data-scroll-target="#reading-strings">Reading Strings</a></li>
+  <li><a href="#input-string-as-a-part-of-output" id="toc-input-string-as-a-part-of-output" class="nav-link" data-scroll-target="#input-string-as-a-part-of-output">Input String as a Part of Output</a></li>
+  <li><a href="#program-execution-waits-for-input" id="toc-program-execution-waits-for-input" class="nav-link" data-scroll-target="#program-execution-waits-for-input">Program Execution Waits for Input</a></li>
+  </ul></li>
+  </ul></li>
+  <li><a href="#variables" id="toc-variables" class="nav-link" data-scroll-target="#variables">1.4 Variables</a>
+  <ul class="collapse">
+  <li><a href="#changing-a-value-assigned-to-a-variable" id="toc-changing-a-value-assigned-to-a-variable" class="nav-link" data-scroll-target="#changing-a-value-assigned-to-a-variable">Changing a Value Assigned to a Variable</a></li>
+  <li><a href="#variables-type-persists" id="toc-variables-type-persists" class="nav-link" data-scroll-target="#variables-type-persists">Variable’s Type Persists</a></li>
+  <li><a href="#naming-variables" id="toc-naming-variables" class="nav-link" data-scroll-target="#naming-variables">Naming Variables</a></li>
+  <li><a href="#the-type-of-the-variable-informs-of-possible-values" id="toc-the-type-of-the-variable-informs-of-possible-values" class="nav-link" data-scroll-target="#the-type-of-the-variable-informs-of-possible-values">The Type of the Variable Informs of Possible Values</a></li>
+  <li><a href="#reading-different-variable-types-from-user" id="toc-reading-different-variable-types-from-user" class="nav-link" data-scroll-target="#reading-different-variable-types-from-user">Reading Different Variable Types from User</a>
+  <ul class="collapse">
+  <li><a href="#reading-integers" id="toc-reading-integers" class="nav-link" data-scroll-target="#reading-integers">Reading Integers</a></li>
+  <li><a href="#reading-doubles" id="toc-reading-doubles" class="nav-link" data-scroll-target="#reading-doubles">Reading Doubles</a></li>
+  <li><a href="#reading-booleans" id="toc-reading-booleans" class="nav-link" data-scroll-target="#reading-booleans">Reading Booleans</a></li>
+  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary">Summary</a></li>
+  </ul></li>
+  </ul></li>
   <li><a href="#calculating-with-numbers" id="toc-calculating-with-numbers" class="nav-link" data-scroll-target="#calculating-with-numbers">1.5 Calculating with numbers</a></li>
   <li><a href="#conditional-statements-and-conditional-operation" id="toc-conditional-statements-and-conditional-operation" class="nav-link" data-scroll-target="#conditional-statements-and-conditional-operation">1.6 Conditional statements and conditional operation</a></li>
   <li><a href="#programming-in-our-society" id="toc-programming-in-our-society" class="nav-link" data-scroll-target="#programming-in-our-society">1.7 Programming in our society</a></li>
-  </ul></li>
-  <li><a href="#part-2---repetition-and-functionality" id="toc-part-2---repetition-and-functionality" class="nav-link" data-scroll-target="#part-2---repetition-and-functionality">Part 2 - Repetition and Functionality</a>
-  <ul class="collapse">
-  <li><a href="#recurring-problems-and-patterns-to-solve-them" id="toc-recurring-problems-and-patterns-to-solve-them" class="nav-link" data-scroll-target="#recurring-problems-and-patterns-to-solve-them">2.1 Recurring problems and patterns to solve them</a></li>
-  <li><a href="#repeating-functionality" id="toc-repeating-functionality" class="nav-link" data-scroll-target="#repeating-functionality">2.2 Repeating functionality</a></li>
-  <li><a href="#more-loops" id="toc-more-loops" class="nav-link" data-scroll-target="#more-loops">2.3 More loops</a></li>
-  <li><a href="#methods-and-dividing-the-program-into-smaller-parts" id="toc-methods-and-dividing-the-program-into-smaller-parts" class="nav-link" data-scroll-target="#methods-and-dividing-the-program-into-smaller-parts">2.4 Methods and dividing the program into smaller parts</a></li>
-  <li><a href="#end-questionnaire" id="toc-end-questionnaire" class="nav-link" data-scroll-target="#end-questionnaire">2.5 End questionnaire</a></li>
-  </ul></li>
-  <li><a href="#part-3---lists-and-arrays-and-strings" id="toc-part-3---lists-and-arrays-and-strings" class="nav-link" data-scroll-target="#part-3---lists-and-arrays-and-strings">Part 3 - Lists and Arrays and Strings</a>
-  <ul class="collapse">
-  <li><a href="#discovering-errors" id="toc-discovering-errors" class="nav-link" data-scroll-target="#discovering-errors">3.1 Discovering errors</a></li>
-  <li><a href="#lists" id="toc-lists" class="nav-link" data-scroll-target="#lists">3.2 Lists</a></li>
-  <li><a href="#arrays" id="toc-arrays" class="nav-link" data-scroll-target="#arrays">3.3 Arrays</a></li>
-  <li><a href="#using-strings" id="toc-using-strings" class="nav-link" data-scroll-target="#using-strings">3.4 Using strings</a></li>
-  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary">3.5 Summary</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -118,7 +129,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Java Programming I</h1>
+<h1 class="title">Java Programming I - Part 1</h1>
 </div>
 
 
@@ -516,6 +527,273 @@ Tip
 </section>
 <section id="variables" class="level2">
 <h2 class="anchored" data-anchor-id="variables">1.4 Variables</h2>
+<p>A variable can be thought of as a container in which information of a given type can be stored. Examples include <code>String</code>, <code>int</code>, <code>double</code>, and <code>boolean</code>.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode java code-with-copy"><code class="sourceCode java"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> months <span class="op">=</span> <span class="dv">12</span><span class="op">;</span></span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a><span class="bu">String</span> text <span class="op">=</span> <span class="st">"contains text"</span></span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> wholeNumber <span class="op">=</span> <span class="dv">123</span><span class="op">;</span></span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a><span class="dt">double</span> floatingPoint <span class="op">=</span> <span class="fl">3.141592653</span><span class="op">;</span></span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a><span class="dt">boolean</span> trueOrFalse <span class="op">=</span> <span class="kw">true</span><span class="op">;</span></span>
+<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a><span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"Text variable: "</span> <span class="op">+</span> text<span class="op">);</span></span>
+<span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a><span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"Integer variable: "</span> <span class="op">+</span> wholeNumber<span class="op">);</span></span>
+<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a><span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"Floating-point variable: "</span> <span class="op">+</span> floatingPoint<span class="op">);</span></span>
+<span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a><span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"Boolean: "</span> <span class="op">+</span> trueOrFalse<span class="op">);</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Programming exercise: Various Variables
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong><a href="../code/part01-Part01_11.VariousVariables/src/main/java/VariousVariables.java">VariousVariables.java</a></strong></p>
+</div>
+</div>
+<p>Variable names are unique. The <code>Example</code> class below is faulty as it attempts to create the <code>pi</code> variable twice. The variable is created the <em>first</em> time it is declared.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb16"><pre class="sourceCode java code-with-copy"><code class="sourceCode java"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="kw">public</span> <span class="kw">class</span> Example <span class="op">{</span></span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>    <span class="kw">public</span> <span class="dt">static</span> <span class="dt">void</span> <span class="fu">main</span><span class="op">(</span><span class="bu">String</span><span class="op">[]</span> args<span class="op">)</span> <span class="op">{</span></span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a>        <span class="dt">double</span> pi <span class="op">=</span> <span class="fl">3.14</span><span class="op">;</span></span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a>        <span class="dt">double</span> pi <span class="op">=</span> <span class="fl">3.141592653</span><span class="op">;</span></span>
+<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb16-6"><a href="#cb16-6" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"The value of pi is: "</span> <span class="op">+</span> pi<span class="op">);</span></span>
+<span id="cb16-7"><a href="#cb16-7" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
+<span id="cb16-8"><a href="#cb16-8" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>The variable type is stated when the variable is first declared. When a new value is assigned to the variable, the type is no longer declared.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="sourceCode java code-with-copy"><code class="sourceCode java"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> value <span class="op">=</span> <span class="dv">10</span><span class="op">;</span></span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a><span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span>value<span class="op">);</span></span>
+<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a>value <span class="op">=</span> <span class="dv">4</span><span class="op">;</span></span>
+<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a><span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span>value<span class="op">);</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<section id="changing-a-value-assigned-to-a-variable" class="level4">
+<h4 class="anchored" data-anchor-id="changing-a-value-assigned-to-a-variable">Changing a Value Assigned to a Variable</h4>
+<p>A variable exists from the moment of its declaration, and its initial value is preserved until another value is assigned to it. Remember, the variable type is only stated during the initial variable declaration, e.g., <code>int number = 123; number = 42;</code></p>
+<p>A “named container” is created for each variable. The value on the right side of the equals sign is copied into this named container.</p>
+<p>When a variable is referenced by name in a program, its value is retrieved from a container that has the corresponding name.</p>
+<p>When a <em>new</em> value is assigned to a variable (e.g., <code>number = 42</code>), a check is run to see whether a container with the given name already exists. If one does, the new value is copied in the place of the old value, and the old value disappears. If a container is <em>not</em> found, the program execution ends in an error message, or it fails to run.</p>
+<p>A variable can only hold one value at a time.</p>
+</section>
+<section id="variables-type-persists" class="level3">
+<h3 class="anchored" data-anchor-id="variables-type-persists">Variable’s Type Persists</h3>
+<p>Variable’s type cannot be changed once declared. A boolean cannot be assigned to a variable of the integer type, nor the other way around.</p>
+<p>Exceptions exist. An <strong>integer</strong> can be assigned to <strong>double</strong> variable, since Java knows how to convert an integer to a double during assignment.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb18"><pre class="sourceCode java code-with-copy"><code class="sourceCode java"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="dt">double</span> floatingPoint <span class="op">=</span> <span class="fl">0.42</span></span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>floatingPoint <span class="op">=</span> <span class="dv">1</span><span class="op">;</span> <span class="co">// Works</span></span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a>in value <span class="op">=</span> <span class="dv">10</span><span class="op">;</span></span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>floatingPoint <span class="op">=</span> value<span class="op">;</span> <span class="co">// Also works</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Important
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>A floating-point value <strong><em>cannot</em></strong> be assigned to an integer variable.</p>
+<p>The intent is to prevent developers from making errors that lead to loss of information.</p>
+</div>
+</div>
+</section>
+<section id="naming-variables" class="level3">
+<h3 class="anchored" data-anchor-id="naming-variables">Naming Variables</h3>
+<p>Naming variables is a fundamental aspect of describing a program.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb19"><pre class="sourceCode java code-with-copy"><code class="sourceCode java"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="co">// Very unclear</span></span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a><span class="dt">double</span> a <span class="op">=</span> <span class="fl">3.14</span><span class="op">;</span></span>
+<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a><span class="dt">double</span> b <span class="op">=</span> <span class="fl">22.0</span><span class="op">;</span></span>
+<span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a><span class="dt">double</span> c <span class="op">=</span> a <span class="op">*</span> b <span class="op">*</span> b</span>
+<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a><span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span>c<span class="op">);</span></span>
+<span id="cb19-6"><a href="#cb19-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb19-7"><a href="#cb19-7" aria-hidden="true" tabindex="-1"></a><span class="co">// Readable, descriptive, intuitive; does the same thing</span></span>
+<span id="cb19-8"><a href="#cb19-8" aria-hidden="true" tabindex="-1"></a><span class="dt">double</span> pi <span class="op">=</span> <span class="fl">3.14</span><span class="op">;</span></span>
+<span id="cb19-9"><a href="#cb19-9" aria-hidden="true" tabindex="-1"></a><span class="dt">double</span> radius <span class="op">=</span> <span class="fl">22.0</span><span class="op">;</span></span>
+<span id="cb19-10"><a href="#cb19-10" aria-hidden="true" tabindex="-1"></a><span class="dt">double</span> surfaceArea <span class="op">=</span> pi <span class="op">*</span> radius <span class="op">*</span> radius<span class="op">;</span></span>
+<span id="cb19-11"><a href="#cb19-11" aria-hidden="true" tabindex="-1"></a><span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span>surfaceArea<span class="op">);</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="callout callout-style-default callout-tip callout-empty-content callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Variables Express the Program and the Problem to Be Solved
+</div>
+</div>
+<div class="callout-body-container callout-body">
+
+</div>
+</div>
+<p>The convention in Java is to use camelCase.</p>
+<p>E.g. <code>int camelCaseVariable = 7;</code></p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb20"><pre class="sourceCode java code-with-copy"><code class="sourceCode java"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="co">// Permissible Variable Names</span></span>
+<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a>lastDayOfMonth <span class="op">=</span> <span class="dv">20</span></span>
+<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>firstYear <span class="op">=</span> <span class="dv">1952</span></span>
+<span id="cb20-4"><a href="#cb20-4" aria-hidden="true" tabindex="-1"></a>name <span class="op">=</span> <span class="st">"Essi"</span></span>
+<span id="cb20-5"><a href="#cb20-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb20-6"><a href="#cb20-6" aria-hidden="true" tabindex="-1"></a><span class="co">// Impermissible Variable Names</span></span>
+<span id="cb20-7"><a href="#cb20-7" aria-hidden="true" tabindex="-1"></a><span class="co">// last day of month</span></span>
+<span id="cb20-8"><a href="#cb20-8" aria-hidden="true" tabindex="-1"></a><span class="co">// 1day</span></span>
+<span id="cb20-9"><a href="#cb20-9" aria-hidden="true" tabindex="-1"></a><span class="co">// beware!</span></span>
+<span id="cb20-10"><a href="#cb20-10" aria-hidden="true" tabindex="-1"></a><span class="co">// 1920</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="the-type-of-the-variable-informs-of-possible-values" class="level3">
+<h3 class="anchored" data-anchor-id="the-type-of-the-variable-informs-of-possible-values">The Type of the Variable Informs of Possible Values</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 23%">
+<col style="width: 35%">
+<col style="width: 40%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Type</th>
+<th>Example</th>
+<th>Accepted values</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Whole number</td>
+<td><code>int value = 4;</code></td>
+<td>-2147483648 - 2147483647</td>
+</tr>
+<tr class="even">
+<td>Floating-point</td>
+<td><code>double value = 4.2;</code></td>
+<td>Decimals up to ~<code>2**1023</code></td>
+</tr>
+<tr class="odd">
+<td><code>String</code></td>
+<td><code>String text = "Hi!";</code></td>
+<td>Text enclosed in <code>" "</code></td>
+</tr>
+<tr class="even">
+<td>True or false</td>
+<td><code>boolean right = true;</code></td>
+<td>The value <code>true</code> or <code>false</code></td>
+</tr>
+</tbody>
+</table>
+<div class="callout-info">
+<p>When a decimal number is represented with a floating-point number, the value can be inaccurate as floating-points are incapable of representing all decimal numbers.</p>
+<p>The reasons behind this are explored in a computer organization course.</p>
+</div>
+</section>
+<section id="reading-different-variable-types-from-user" class="level3">
+<h3 class="anchored" data-anchor-id="reading-different-variable-types-from-user">Reading Different Variable Types from User</h3>
+<p>So far, user input has always been read as a string with the <code>nextLine</code> command of the Scanner helper method.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb21"><pre class="sourceCode java code-with-copy"><code class="sourceCode java"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="kw">import</span> <span class="im">java</span><span class="op">.</span><span class="im">util</span><span class="op">.</span><span class="im">Scanner</span><span class="op">;</span></span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a><span class="kw">...</span></span>
+<span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a>        <span class="bu">Scanner</span> reader <span class="op">=</span> <span class="kw">new</span> <span class="bu">Scanner</span><span class="op">(</span><span class="bu">System</span><span class="op">.</span><span class="fu">in</span><span class="op">);</span></span>
+<span id="cb21-4"><a href="#cb21-4" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"Write text and press enter: "</span><span class="op">);</span></span>
+<span id="cb21-5"><a href="#cb21-5" aria-hidden="true" tabindex="-1"></a>        <span class="bu">String</span> text <span class="op">=</span> reader<span class="op">.</span><span class="fu">nextLine</span><span class="op">();</span></span>
+<span id="cb21-6"><a href="#cb21-6" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"You wrote "</span> <span class="op">+</span> text<span class="op">);</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<section id="reading-integers" class="level4">
+<h4 class="anchored" data-anchor-id="reading-integers">Reading Integers</h4>
+<p>The <code>Integer.valueOf</code> command converts a string to an integer. It takes the string containing the value to be converted as a parameter.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb22"><pre class="sourceCode java code-with-copy"><code class="sourceCode java"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="bu">String</span> valueAsString <span class="op">=</span> <span class="st">"42"</span><span class="op">;</span></span>
+<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> value <span class="op">=</span> <span class="bu">Integer</span><span class="op">.</span><span class="fu">valueOf</span><span class="op">(</span>valueAsString<span class="op">);</span></span>
+<span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a><span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span>value<span class="op">);</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>When using a Scanner object, the reading of the value is usually inserted <em>directly</em> into the type conversion.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb23"><pre class="sourceCode java code-with-copy"><code class="sourceCode java"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="kw">import</span> <span class="im">java</span><span class="op">.</span><span class="im">util</span><span class="op">.</span><span class="im">Scanner</span><span class="op">;</span></span>
+<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a><span class="kw">public</span> <span class="kw">class</span> Program <span class="op">{</span></span>
+<span id="cb23-4"><a href="#cb23-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-5"><a href="#cb23-5" aria-hidden="true" tabindex="-1"></a>    <span class="kw">public</span> <span class="dt">static</span> <span class="dt">void</span> <span class="fu">main</span><span class="op">(</span><span class="bu">String</span><span class="op">[]</span> args<span class="op">)</span> <span class="op">{</span></span>
+<span id="cb23-6"><a href="#cb23-6" aria-hidden="true" tabindex="-1"></a>        <span class="bu">Scanner</span> scanner <span class="op">=</span> <span class="kw">new</span> <span class="bu">Scanner</span><span class="op">(</span><span class="bu">System</span><span class="op">.</span><span class="fu">in</span><span class="op">);</span></span>
+<span id="cb23-7"><a href="#cb23-7" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb23-8"><a href="#cb23-8" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"Write a value "</span><span class="op">);</span></span>
+<span id="cb23-9"><a href="#cb23-9" aria-hidden="true" tabindex="-1"></a>        <span class="dt">int</span> value <span class="op">=</span> <span class="bu">Integer</span><span class="op">.</span><span class="fu">valueOf</span><span class="op">(</span>scanner<span class="op">.</span><span class="fu">nextLine</span><span class="op">());</span></span>
+<span id="cb23-10"><a href="#cb23-10" aria-hidden="true" tabindex="-1"></a>        <span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">"You wrote "</span> <span class="op">+</span> value<span class="op">);</span></span>
+<span id="cb23-11"><a href="#cb23-11" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
+<span id="cb23-12"><a href="#cb23-12" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Programming exercise: Integer Input
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong><a href="../code/part01-Part01_12.IntegerInput/src/main/java/IntegerInput.java">IntegerInput.java</a></strong></p>
+</div>
+</div>
+</section>
+<section id="reading-doubles" class="level4">
+<h4 class="anchored" data-anchor-id="reading-doubles">Reading Doubles</h4>
+<p>The <code>Double.valueOf</code> command converts a string to a double. It takes the string containing the value to be converted as a parameter.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb24"><pre class="sourceCode java code-with-copy"><code class="sourceCode java"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="bu">String</span> valueAsString <span class="op">=</span> <span class="st">"42.42"</span><span class="op">;</span></span>
+<span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a><span class="dt">double</span> value <span class="op">=</span> <span class="bu">Double</span><span class="op">.</span><span class="fu">valueOf</span><span class="op">(</span>valueAsString<span class="op">);</span></span>
+<span id="cb24-3"><a href="#cb24-3" aria-hidden="true" tabindex="-1"></a><span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span>value<span class="op">);</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>It’s also possible to read an integer value into a double. In this case, the value is converted automatically to type double.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Programming exercise: Double Input
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong><a href="../code/part01-Part01_13.DoubleInput/src/main/java/DoubleInput.java">DoubleInput.java</a></strong></p>
+</div>
+</div>
+</section>
+<section id="reading-booleans" class="level4">
+<h4 class="anchored" data-anchor-id="reading-booleans">Reading Booleans</h4>
+<p>The <code>Boolean.valueOf</code> command converts a string to a boolean.</p>
+<p>To convert to a boolean, the string must be “true” if we want the boolean to be <code>true</code>. Here, the case is insensitive, e.g, “tRuE” turns into boolean <code>true</code>.</p>
+<p>All other strings turn into the boolean <code>false</code>.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb25"><pre class="sourceCode java code-with-copy"><code class="sourceCode java"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="dt">boolean</span> value <span class="op">=</span> <span class="bu">Boolean</span><span class="op">.</span><span class="fu">valueOf</span><span class="op">(</span>scanner<span class="op">.</span><span class="fu">nextLine</span><span class="op">());</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Programming exercise: Boolean Input
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong><a href="../code/part01-Part01_14.BooleanInput/src/main/java/BooleanInput.java">BooleanInput.java</a></strong></p>
+</div>
+</div>
+</section>
+<section id="summary" class="level4">
+<h4 class="anchored" data-anchor-id="summary">Summary</h4>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb26"><pre class="sourceCode java code-with-copy"><code class="sourceCode java"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a><span class="kw">import</span> <span class="im">java</span><span class="op">.</span><span class="im">util</span><span class="op">.</span><span class="im">Scanner</span><span class="op">;</span></span>
+<span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb26-3"><a href="#cb26-3" aria-hidden="true" tabindex="-1"></a><span class="kw">public</span> <span class="kw">class</span> Program <span class="op">{</span></span>
+<span id="cb26-4"><a href="#cb26-4" aria-hidden="true" tabindex="-1"></a>    <span class="kw">public</span> <span class="dt">static</span> <span class="dt">void</span> <span class="fu">main</span><span class="op">(</span><span class="bu">String</span><span class="op">[]</span> args<span class="op">)</span> <span class="op">{</span></span>
+<span id="cb26-5"><a href="#cb26-5" aria-hidden="true" tabindex="-1"></a>        <span class="bu">Scanner</span> scanner <span class="op">=</span> <span class="kw">new</span> <span class="bu">Scanner</span><span class="op">(</span><span class="bu">System</span><span class="op">.</span><span class="fu">in</span><span class="op">);</span></span>
+<span id="cb26-6"><a href="#cb26-6" aria-hidden="true" tabindex="-1"></a>        <span class="bu">String</span> text <span class="op">=</span> scanner<span class="op">.</span><span class="fu">nextLine</span><span class="op">();</span></span>
+<span id="cb26-7"><a href="#cb26-7" aria-hidden="true" tabindex="-1"></a>        <span class="dt">int</span> integer <span class="op">=</span> <span class="bu">Integer</span><span class="op">.</span><span class="fu">valueOf</span><span class="op">(</span>scanner<span class="op">.</span><span class="fu">nextLine</span><span class="op">());</span></span>
+<span id="cb26-8"><a href="#cb26-8" aria-hidden="true" tabindex="-1"></a>        <span class="dt">boolean</span> trueOrFalse <span class="op">=</span> <span class="bu">Boolean</span><span class="op">.</span><span class="fu">valueOf</span><span class="op">(</span>scanner<span class="op">.</span><span class="fu">nextLine</span><span class="op">());</span></span>
+<span id="cb26-9"><a href="#cb26-9" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb26-10"><a href="#cb26-10" aria-hidden="true" tabindex="-1"></a>        <span class="co">// etc.</span></span>
+<span id="cb26-11"><a href="#cb26-11" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
+<span id="cb26-12"><a href="#cb26-12" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Programming exercise: Different Types of Input
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong><a href="../code/part01-Part01_15.DifferentTypesOfInput/src/main/java/DifferentTypesOfInput.java">DifferentTypesOfInput.java</a></strong></p>
+</div>
+</div>
+<div style="page-break-after: always;"></div>
+</section>
+</section>
 </section>
 <section id="calculating-with-numbers" class="level2">
 <h2 class="anchored" data-anchor-id="calculating-with-numbers">1.5 Calculating with numbers</h2>
@@ -525,42 +803,6 @@ Tip
 </section>
 <section id="programming-in-our-society" class="level2">
 <h2 class="anchored" data-anchor-id="programming-in-our-society">1.7 Programming in our society</h2>
-</section>
-</section>
-<section id="part-2---repetition-and-functionality" class="level1">
-<h1>Part 2 - Repetition and Functionality</h1>
-<section id="recurring-problems-and-patterns-to-solve-them" class="level2">
-<h2 class="anchored" data-anchor-id="recurring-problems-and-patterns-to-solve-them">2.1 Recurring problems and patterns to solve them</h2>
-</section>
-<section id="repeating-functionality" class="level2">
-<h2 class="anchored" data-anchor-id="repeating-functionality">2.2 Repeating functionality</h2>
-</section>
-<section id="more-loops" class="level2">
-<h2 class="anchored" data-anchor-id="more-loops">2.3 More loops</h2>
-</section>
-<section id="methods-and-dividing-the-program-into-smaller-parts" class="level2">
-<h2 class="anchored" data-anchor-id="methods-and-dividing-the-program-into-smaller-parts">2.4 Methods and dividing the program into smaller parts</h2>
-</section>
-<section id="end-questionnaire" class="level2">
-<h2 class="anchored" data-anchor-id="end-questionnaire">2.5 End questionnaire</h2>
-</section>
-</section>
-<section id="part-3---lists-and-arrays-and-strings" class="level1">
-<h1>Part 3 - Lists and Arrays and Strings</h1>
-<section id="discovering-errors" class="level2">
-<h2 class="anchored" data-anchor-id="discovering-errors">3.1 Discovering errors</h2>
-</section>
-<section id="lists" class="level2">
-<h2 class="anchored" data-anchor-id="lists">3.2 Lists</h2>
-</section>
-<section id="arrays" class="level2">
-<h2 class="anchored" data-anchor-id="arrays">3.3 Arrays</h2>
-</section>
-<section id="using-strings" class="level2">
-<h2 class="anchored" data-anchor-id="using-strings">3.4 Using strings</h2>
-</section>
-<section id="summary" class="level2">
-<h2 class="anchored" data-anchor-id="summary">3.5 Summary</h2>
 </section>
 </section>
 

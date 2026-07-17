@@ -16,7 +16,7 @@ public class Story {
         System.out.println("Here is the story:");
         System.out.println("Once upon a time there was " + charactername + ", who was " + characterjob + ".");
         System.out.println("On the way to work, " + charactername + " reflected on life.");
-        System.out.println("Perhaps " + charactername + " will not be a builder forever.");
+        System.out.println("Perhaps " + charactername + " will not be " + characterjob + " forever.");
 
     }
 }

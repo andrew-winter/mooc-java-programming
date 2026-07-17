@@ -1,5 +1,5 @@
 ---
-title: "Java Programming II"
+title: "Java Programming I - Part 2"
 author: "Andrew Winter"
 toc: true
 toc-depth: 4
@@ -10,6 +10,32 @@ format:
 jupyter: python3
 theme: darkly
 ---
+
+# Part 2 - Repetition and Functionality
+
+## 2.1 Recurring problems and patterns to solve them
+
+## 2.2 Repeating functionality
+
+## 2.3 More loops
+
+## 2.4 Methods and dividing the program into smaller parts
+
+## 2.5 End questionnaire
+
+
+# Part 3 - Lists and Arrays and Strings
+
+## 3.1 Discovering errors
+
+## 3.2 Lists
+
+## 3.3 Arrays
+
+## 3.4 Using strings
+
+## 3.5 Summary
+
 
 # Part 4 - Object-Oriented Programming
 
@@ -46,11 +72,4 @@ theme: darkly
 ## 6.3 Introduction to testing
 
 ## 6.4 Complex programs
-
-# Part 8 - Recap and Hash Maps
-
-
-
-# Part 9 - Inheritance and Interfaces
-
 
